@@ -32,9 +32,9 @@ Here are some of the key projects I've worked on. You can find more details in t
 
 | Project | Description | Technologies Used |
 |---|---|---|
-| **[IoT Agricultural Monitoring System](https://github.com/imed-hamdene/IoT-Agricultural-System)** | An end-to-end IoT system with an autonomous vehicle and stationary sensor node for real-time farm data collection, visualization, and storage. | `ESP32-S3`, `Node-RED`, `MongoDB`, `MQTT`, `HTTP`, `C++` |
-| **[Smart Prosthetic Leg (Edge AI)](https://github.com/imed-hamdene/Smart-Prosthetic-Leg-EdgeAI)** | Re-architected a prosthetic leg prototype to run a Decision Tree model directly on an ESP32-S3 for real-time gait analysis from IMU data. | `ESP32-S3`, `Edge AI`, `Scikit-learn`, `FreeRTOS`, `C++`, `Python` |
-| **[FPGA Reflex Game](https://github.com/imed-hamdene/FPGA-Reflex-Game)** | Designed a reflex game on an FPGA, implemented first in pure VHDL (FSM) and then with a Nios II soft-core processor (C) to compare design approaches. | `FPGA`, `VHDL`, `C`, `Quartus II`, `Nios II`, `ModelSim` |
+| **[IoT Agricultural Monitoring System](https://github.com/imedhamdene/IoT-Agricultural-Monitoring-System)** | An end-to-end IoT system with an autonomous vehicle and stationary sensor node for real-time farm data collection, visualization, and storage. | `ESP32-S3`, `Node-RED`, `MongoDB`, `MQTT`, `HTTP`, `C++` |
+| **[Smart Prosthetic Leg (Edge AI)](https://github.com/imedhamdene/Smart-Prosthetic-Leg-EdgeAI)** | Re-architected a prosthetic leg prototype to run a Decision Tree model directly on an ESP32-S3 for real-time gait analysis from IMU data. | `ESP32-S3`, `Edge AI`, `Scikit-learn`, `FreeRTOS`, `C++`, `Python` |
+| **[FPGA Reflex Game](https://github.com/imedhamdene/FPGA-Reflex-Game)** | Designed a reflex game on an FPGA, implemented first in pure VHDL (FSM) and then with a Nios II soft-core processor (C) to compare design approaches. | `FPGA`, `VHDL`, `C`, `Quartus II`, `Nios II`, `ModelSim` |
 
 ---
 
